@@ -1,27 +1,23 @@
-# Juan Carlos Lacruz
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="img/portada-movil-oscuro.svg">
+  <source media="(max-width: 600px)" srcset="img/portada-movil-claro.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="img/portada-oscuro.svg">
+  <img src="img/portada-claro.svg" width="828" alt="Juan Carlos Lacruz. Desarrollador full stack y QA en Valencia. Dos años construyendo un CRM en producción, ahora QA en Lãberit, y un producto propio llevado de la base de datos al servidor.">
+</picture>
 
-Desarrollador full stack y QA en Valencia. Durante dos años trabajé en un CRM en producción con NestJS, React y PostgreSQL. Ahora soy QA en Lãberit y, por mi cuenta, desarrollo Sobre-IO y hago webs para pequeños negocios.
+<a href="mailto:info@entramaes.com"><picture><source media="(prefers-color-scheme: dark)" srcset="img/contactar-oscuro.svg"><img src="img/contactar-claro.svg" height="44" alt="Contactar: info@entramaes.com"></picture></a> <a href="https://www.linkedin.com/in/juan-carlos-lacruz-lacruz/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/linkedin-oscuro.svg"><img src="img/linkedin-claro.svg" height="44" alt="LinkedIn"></picture></a> <a href="https://github.com/LacruzJSDev/portafolioV2"><picture><source media="(prefers-color-scheme: dark)" srcset="img/codigo-oscuro.svg"><img src="img/codigo-claro.svg" height="44" alt="Código del portafolio"></picture></a>
 
-## Mis webs
+### Lo que construyo y mantengo
 
-| | |
-|---|---|
-| **[Sobre-IO](https://sobreio.entramaes.com)** | App de presupuesto por sobres para el hogar, en Android y en el navegador. Gratis y sin anuncios. |
-| **[Entramaes](https://entramaes.com)** | Mi estudio: webs y aplicaciones a medida para freelancers y pequeños negocios. |
-| **[Portafolio](https://portafolio.entramaes.com)** | Mi experiencia y mis proyectos, también [como API](https://portafolio.entramaes.com/api/v1/profile). El código está en [portafolioV2](https://github.com/LacruzJSDev/portafolioV2). |
+<a href="https://sobreio.entramaes.com"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="img/sobreio-movil-oscuro.svg"><source media="(max-width: 600px)" srcset="img/sobreio-movil-claro.svg"><source media="(prefers-color-scheme: dark)" srcset="img/sobreio-oscuro.svg"><img src="img/sobreio-claro.svg" width="828" alt="Sobre-IO: presupuesto por sobres para el hogar, en Android y en el navegador. Gratis y sin anuncios. sobreio.entramaes.com"></picture></a> <a href="https://entramaes.com"><picture><source media="(prefers-color-scheme: dark)" srcset="img/entramaes-oscuro.svg"><img src="img/entramaes-claro.svg" width="412" alt="Entramaes: mi estudio, webs y aplicaciones a medida para freelancers y pequeños negocios. entramaes.com"></picture></a> <a href="https://portafolio.entramaes.com"><picture><source media="(prefers-color-scheme: dark)" srcset="img/portafolio-oscuro.svg"><img src="img/portafolio-claro.svg" width="412" alt="Portafolio: mi carrera como un sistema en producción, con una API pública. portafolio.entramaes.com"></picture></a>
 
-Las tres funcionan en un servidor que administro yo, con Docker, Caddy, despliegue desde GitHub Actions y monitorización con Prometheus y Grafana.
+### Con qué trabajo
 
-## Con qué trabajo
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="img/tecnologias-movil-oscuro.svg">
+  <source media="(max-width: 600px)" srcset="img/tecnologias-movil-claro.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="img/tecnologias-oscuro.svg">
+  <img src="img/tecnologias-claro.svg" width="828" alt="Frontend: TypeScript, React, Next.js, Tailwind CSS y Astro. Móvil: Kotlin y Compose Multiplatform. Backend: Node.js, NestJS y Express. Datos: PostgreSQL, MongoDB y Supabase. Calidad: Vitest, Jest, pgTAP y Playwright, en curso. Infraestructura: Docker, Caddy, GitHub Actions, Ansible, Prometheus y Grafana. IA: Claude Code, revisando siempre lo generado.">
+</picture>
 
-- **Web:** TypeScript, React, Next.js, Astro, Tailwind CSS
-- **Backend y datos:** Node.js, NestJS, PostgreSQL, MongoDB, Supabase
-- **Móvil:** Kotlin y Compose Multiplatform
-- **Pruebas:** pruebas manuales, Vitest, Jest, pgTAP; empezando con Playwright
-- **IA:** uso Claude Code a diario y reviso y pruebo lo que genera
-
-El código de Sobre-IO y de Entramaes es privado. Si quieres saber cómo están hechos, pregúntame.
-
-## Contacto
-
-[info@entramaes.com](mailto:info@entramaes.com) · [LinkedIn](https://www.linkedin.com/in/juan-carlos-lacruz-lacruz/)
+Todo funciona en un servidor que administro yo. El código de Sobre-IO y de Entramaes es privado: si quieres saber cómo están hechos, [pregúntame](mailto:info@entramaes.com).
